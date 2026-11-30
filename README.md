@@ -1,13 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="assets/hero.svg" alt="Sabrulla Fathima, Java Backend Engineer" width="900"/>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sabrullafathima/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/sabrullafathima/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-</p>
-
-<p align="center"><sub>Colombo, Sri Lanka</sub></p>
+</p> -->
 
 [//]: # (## Overview)
 
@@ -24,6 +17,9 @@
 ## Projects
 
 <sub>Click a card to open its repository.</sub>
+<p align="center">
+  <a href="https://github.com/sabrullafathima/shopping-support-agent"><img src="assets/shopping-agent.svg" width="98%" alt=""/></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/sabrullafathima/high-read-order-service"><img src="assets/card-order-service.svg" width="98%" alt="High-Read Order Service: deepest page 896.5 ms to 8.75 ms, queries per request 2 to 1, failures at 100 users 4.90% to 0%, no overselling"/></a>
@@ -33,8 +29,6 @@
   <a href="https://github.com/sabrullafathima/ridex-backend"><img src="assets/card-ridex-backend.svg" width="49%" alt="Ridex Backend: Java 21, Spring Boot, JPA, MySQL, AWS, WebSockets, JWT, GitHub Actions"/></a>
   <a href="https://github.com/sabrullafathima/ridex-frontend"><img src="assets/card-ridex-frontend.svg" width="49%" alt="Ridex Frontend: React.js, Tailwind CSS, API integration"/></a>
 </p>
-
-<p align="center"><a href="https://ridex-frontend.vercel.app">Ridex live demo</a></p>
 
 [//]: # (<details>)
 
@@ -148,7 +142,7 @@
 ## Skills
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Skills: Java, Spring Boot, Spring Security, REST, WebSockets, JWT, Redis, MySQL, Hibernate, MongoDB, microservices, AWS, Docker, GitHub Actions, CI/CD, JUnit5, Mockito and more" width="900"/>
+  <img src="assets/skills.svg" alt="Skills: Python, AI, AI Agent, Java, Spring Boot, Spring Security, REST, WebSockets, JWT, Redis, MySQL, Hibernate, MongoDB, microservices, AWS, Docker, GitHub Actions, CI/CD, JUnit5, Mockito and more" width="900"/>
 </p>
 
 [//]: # (<details>)
@@ -171,4 +165,9 @@
 [//]: # ()
 [//]: # (- LinkedIn: https://www.linkedin.com/in/sabrullafathima/)
 
-[//]: # (- Location: Colombo, Sri Lanka)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sabrullafathima/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/sabrullafathima/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+</p>
+
+<p align="center"><sub>Colombo, Sri Lanka</sub></p>
